@@ -1,0 +1,179 @@
+@import './variables.css';
+@import './animations.css';
+
+/* RESET & CORE DEFAULTS */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  image-rendering: pixelated;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+}
+
+html, body {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* CRT SCANLINE & NOISE ATMOSPHERE */
+.crt-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 99999;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.25) 50%
+  ), linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.03),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.03)
+  );
+  background-size: 100% 3px, 6px 100%;
+  opacity: 0.75;
+}
+
+.crt-vignette {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 99998;
+  box-shadow: inset 0 0 100px rgba(0, 0, 0, 0.8);
+}
+
+/* RETRO GRID BACKGROUND */
+.retro-grid-bg {
+  background-color: var(--bg-primary);
+  background-image: 
+    linear-gradient(rgba(255, 32, 40, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 32, 40, 0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* TYPOGRAPHY UTILITIES */
+h1, h2, h3, .font-pixel {
+  font-family: var(--font-pixel);
+  letter-spacing: 1px;
+  color: var(--text-primary);
+}
+
+.text-gold {
+  color: var(--yellow);
+  text-shadow: 0 0 8px var(--gold-glow);
+}
+
+.text-red {
+  color: var(--red);
+  text-shadow: 0 0 8px var(--red-glow);
+}
+
+.text-green {
+  color: var(--green);
+  text-shadow: 0 0 8px var(--green-glow);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.font-code {
+  font-family: var(--font-code);
+}
+
+/* CUSTOM RETRO SCROLLBAR */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-secondary);
+  border: 1px solid var(--bg-panel-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--crimson);
+  border: 2px solid var(--yellow);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--red);
+}
+
+/* SELECTION */
+::selection {
+  background-color: var(--red);
+  color: #FFFFFF;
+}
+
+/* LAYOUT CONTAINER */
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* BUTTON BASE */
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-pixel);
+}
+
+/* LINKS */
+a {
+  color: var(--yellow);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* UTILITY CLASSES */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-1 { gap: 0.25rem; }
+.gap-2 { gap: 0.5rem; }
+.gap-3 { gap: 0.75rem; }
+.gap-4 { gap: 1rem; }
+.gap-6 { gap: 1.5rem; }
+.gap-8 { gap: 2rem; }
+.w-full { width: 100%; }
+
+/* INPUTS */
+.pixel-input {
+  background-color: var(--bg-panel);
+  border: 2px solid var(--crimson);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  padding: 0.75rem 1rem;
+  outline: none;
+  box-shadow: inset 2px 2px 0px #000000;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pixel-input:focus {
+  border-color: var(--yellow);
+  box-shadow: 0 0 10px var(--gold-glow);
+}

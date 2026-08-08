@@ -1,0 +1,47 @@
+:root {
+  /* Background colors */
+  --bg-primary: #050507;
+  --bg-secondary: #0D080A;
+  --bg-panel: #160509;
+  --bg-panel-light: #211015;
+  --bg-panel-hover: #2E161C;
+  --bg-card: #18090C;
+  --bg-darker: #020203;
+
+  /* Primary Accent - Gold / Yellow */
+  --yellow: #FFD400;
+  --gold: #FFB000;
+  --gold-glow: rgba(255, 212, 0, 0.4);
+
+  /* Secondary Accent - Red / Crimson / Orange */
+  --red: #FF2028;
+  --crimson: #B50919;
+  --orange: #FF6A00;
+  --red-glow: rgba(255, 32, 40, 0.4);
+
+  /* Status Colors */
+  --green: #00FF66;
+  --green-glow: rgba(0, 255, 102, 0.4);
+  --green-dark: #005522;
+  --cyan: #00F0FF;
+
+  /* Text Colors */
+  --text-primary: #FFF4D0;
+  --text-secondary: #D7C7B0;
+  --text-muted: #8F8174;
+  --text-dark: #120608;
+
+  /* Borders & Shadows */
+  --border-pixel: 3px solid var(--gold);
+  --border-red: 3px solid var(--red);
+  --border-panel: 2px solid #3A1B22;
+  --pixel-shadow: 4px 4px 0px #000000;
+  --pixel-shadow-red: 4px 4px 0px var(--crimson);
+  --pixel-shadow-gold: 4px 4px 0px var(--gold);
+
+  /* Fonts */
+  --font-logo: 'Press Start 2P', monospace;
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-body: 'Pixelify Sans', sans-serif;
+  --font-code: 'VT323', monospace;
+}

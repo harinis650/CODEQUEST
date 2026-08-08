@@ -1,0 +1,84 @@
+.auth-page {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+}
+
+.auth-container {
+  width: 100%;
+  max-width: 480px;
+}
+
+.auth-panel {
+  width: 100%;
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.auth-logo {
+  font-size: 0.9rem;
+  color: var(--yellow);
+}
+
+.auth-title {
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  margin-top: 0.5rem;
+}
+
+.auth-sub {
+  color: var(--green);
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.auth-error {
+  background-color: rgba(255, 32, 40, 0.15);
+  border: 2px solid var(--red);
+  color: var(--red);
+  padding: 0.75rem 1rem;
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form-label {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.auth-submit {
+  margin-top: 0.5rem;
+}
+
+.auth-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  border-top: 2px solid var(--bg-panel-light);
+  padding-top: 1rem;
+}
+
+.auth-link {
+  color: var(--yellow);
+  font-size: 0.8rem;
+  margin-left: 0.3rem;
+}

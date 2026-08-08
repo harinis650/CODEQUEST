@@ -1,0 +1,21 @@
+.sound-toggle-btn {
+  background-color: var(--bg-panel);
+  border: 2px solid var(--crimson);
+  color: var(--yellow);
+  padding: 0.4rem 0.6rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 2px 0px #000000;
+  transition: all 0.15s ease;
+}
+
+.sound-toggle-btn:hover {
+  border-color: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.sound-off {
+  color: var(--text-muted);
+  border-color: var(--bg-panel-light);
+}

@@ -1,0 +1,96 @@
+/* KEYFRAME ANIMATIONS */
+
+@keyframes pulseGlow {
+  0% {
+    box-shadow: 0 0 5px var(--gold-glow);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--yellow), 0 0 30px var(--gold-glow);
+  }
+  100% {
+    box-shadow: 0 0 5px var(--gold-glow);
+  }
+}
+
+@keyframes pulseRed {
+  0% {
+    box-shadow: 0 0 5px var(--red-glow);
+  }
+  50% {
+    box-shadow: 0 0 20px var(--red), 0 0 30px var(--red-glow);
+  }
+  100% {
+    box-shadow: 0 0 5px var(--red-glow);
+  }
+}
+
+@keyframes floatTag {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+@keyframes shakeLocked {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+
+@keyframes levelUpPopup {
+  0% {
+    transform: scale(0.5) rotate(-5deg);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1) rotate(2deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 1;
+  }
+}
+
+@keyframes particleFly {
+  0% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(var(--tx, 40px), var(--ty, -60px)) scale(0);
+    opacity: 0;
+  }
+}
+
+@keyframes xpFill {
+  from { width: 0%; }
+  to { width: var(--target-width, 100%); }
+}
+
+/* ANIMATION UTILITIES */
+.animate-pulse-glow {
+  animation: pulseGlow 2s infinite ease-in-out;
+}
+
+.animate-pulse-red {
+  animation: pulseRed 1.5s infinite ease-in-out;
+}
+
+.animate-float {
+  animation: floatTag 3s infinite ease-in-out;
+}
+
+.shake-on-hover:hover {
+  animation: shakeLocked 0.4s ease-in-out;
+}
+
+.animate-level-up {
+  animation: levelUpPopup 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+}

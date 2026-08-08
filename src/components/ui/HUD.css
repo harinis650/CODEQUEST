@@ -1,0 +1,95 @@
+.game-hud {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background-color: var(--bg-panel);
+  border: 2px solid var(--crimson);
+  padding: 0.4rem 0.85rem;
+  box-shadow: 2px 2px 0px #000000;
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.hud-login-btn {
+  font-family: var(--font-pixel);
+  font-size: 0.8rem;
+  color: var(--yellow);
+  background-color: var(--bg-panel);
+  border: 2px solid var(--gold);
+  padding: 0.5rem 0.85rem;
+  box-shadow: 2px 2px 0px #000000;
+  text-decoration: none;
+  display: inline-block;
+  transition: all 0.15s ease;
+}
+
+.hud-login-btn:hover {
+  background-color: var(--bg-panel-hover);
+  color: var(--yellow);
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.hud-item {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: var(--bg-secondary);
+  padding: 0.25rem 0.6rem;
+  border: 1px solid var(--bg-panel-light);
+}
+
+.hud-level {
+  border-color: var(--gold);
+  color: var(--yellow);
+}
+
+.hud-level .hud-label {
+  color: var(--text-muted);
+  font-size: 0.7rem;
+}
+
+.hud-xp {
+  color: var(--yellow);
+}
+
+.hud-coins {
+  color: #FFDF00;
+}
+
+.hud-streak {
+  color: var(--orange);
+}
+
+.hud-user {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-left: auto;
+  color: var(--text-primary);
+  border: 1px solid var(--gold);
+  padding: 0.2rem 0.5rem;
+  background-color: var(--bg-panel-light);
+}
+
+.hud-avatar {
+  font-size: 1rem;
+}
+
+.hud-name {
+  color: var(--yellow);
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .game-hud {
+    gap: 0.5rem;
+    font-size: 0.7rem;
+  }
+  .hud-user {
+    margin-left: 0;
+    width: 100%;
+    justify-content: center;
+  }
+}

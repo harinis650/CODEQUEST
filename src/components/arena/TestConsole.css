@@ -1,0 +1,127 @@
+.test-console-panel {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  border: 3px solid var(--crimson);
+  box-shadow: 4px 4px 0px #000000;
+  height: 100%;
+}
+
+.console-tabs {
+  background-color: var(--bg-panel);
+  border-bottom: 2px solid var(--crimson);
+  display: flex;
+}
+
+.console-tab {
+  background: none;
+  border: none;
+  border-right: 2px solid var(--bg-panel-light);
+  color: var(--text-muted);
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+  padding: 0.65rem 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.console-tab:hover {
+  color: var(--yellow);
+  background-color: var(--bg-panel-light);
+}
+
+.console-tab.active {
+  color: var(--yellow);
+  background-color: var(--bg-secondary);
+  border-bottom: 2px solid var(--gold);
+}
+
+.console-body {
+  padding: 1rem;
+  flex-grow: 1;
+  background-color: #050203;
+  overflow-y: auto;
+  min-height: 180px;
+}
+
+.console-placeholder {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.testcases-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.testcase-item {
+  background-color: var(--bg-panel);
+  border: 2px solid var(--bg-panel-light);
+  padding: 0.75rem 1rem;
+}
+
+.tc-pass {
+  border-color: var(--green-dark);
+}
+
+.tc-fail {
+  border-color: var(--crimson);
+}
+
+.tc-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-pixel);
+  font-size: 0.75rem;
+}
+
+.tc-pass .tc-icon, .tc-pass .tc-status {
+  color: var(--green);
+}
+
+.tc-fail .tc-icon, .tc-fail .tc-status {
+  color: var(--red);
+}
+
+.tc-title {
+  flex-grow: 1;
+  color: var(--text-primary);
+}
+
+.tc-error {
+  margin-top: 0.5rem;
+  color: var(--red);
+  font-size: 1rem;
+  background-color: rgba(255, 32, 40, 0.1);
+  padding: 0.4rem 0.6rem;
+  border-left: 2px solid var(--red);
+}
+
+.output-terminal {
+  font-size: 1.15rem;
+  color: var(--green);
+  line-height: 1.5;
+}
+
+.output-err {
+  color: var(--red);
+  margin-bottom: 0.5rem;
+}
+
+.output-text {
+  font-family: inherit;
+  white-space: pre-wrap;
+}
+
+.console-loading {
+  font-size: 1.2rem;
+  color: var(--yellow);
+}
+
+.blink {
+  animation: pulseGlow 1s infinite alternate;
+}

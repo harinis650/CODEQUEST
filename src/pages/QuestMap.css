@@ -1,0 +1,161 @@
+.questmap-page {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.map-header {
+  text-align: center;
+}
+
+.map-title {
+  font-size: 2.2rem;
+  color: var(--yellow);
+  margin-top: 0.25rem;
+}
+
+.map-subtitle {
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.game-path-container {
+  background-color: var(--bg-panel);
+  border: 3px solid var(--crimson);
+  box-shadow: 4px 4px 0px #000000;
+  padding: 1.75rem 1.25rem;
+  overflow-x: auto;
+}
+
+.path-title {
+  font-size: 0.9rem;
+  color: var(--yellow);
+  margin-bottom: 1.25rem;
+  text-align: center;
+}
+
+.path-nodes {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 900px;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+}
+
+.level-node {
+  background-color: var(--bg-secondary);
+  border: 3px solid var(--bg-panel-light);
+  box-shadow: 4px 4px 0px #000000;
+  padding: 0.85rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 110px;
+}
+
+.level-node:hover {
+  transform: translateY(-4px);
+  border-color: var(--yellow);
+}
+
+.node-icon {
+  font-size: 1.75rem;
+}
+
+.node-lvl {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+}
+
+.node-title {
+  font-size: 0.65rem;
+  color: var(--text-primary);
+  text-align: center;
+  line-height: 1.2;
+}
+
+.node-status {
+  font-size: 0.75rem;
+}
+
+.cleared-node {
+  border-color: var(--green);
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--green-glow);
+  .node-status { color: var(--green); }
+}
+
+.unlocked-node {
+  border-color: var(--gold);
+  .node-status { color: var(--yellow); }
+}
+
+.locked-node {
+  opacity: 0.6;
+  .node-status { color: var(--text-muted); }
+}
+
+.boss-node {
+  border-color: var(--red);
+  box-shadow: 4px 4px 0px #000000, 0 0 15px var(--red-glow);
+  animation: pulseRed 2s infinite ease-in-out;
+}
+
+.selected-node {
+  background-color: var(--bg-panel-hover);
+  border-color: var(--yellow);
+  box-shadow: 4px 4px 0px #000000, 0 0 15px var(--gold-glow);
+}
+
+.path-line {
+  font-family: var(--font-pixel);
+  color: var(--crimson);
+  font-size: 0.8rem;
+  user-select: none;
+}
+
+.map-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.filter-label {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-right: 0.5rem;
+}
+
+.filter-chip {
+  background-color: var(--bg-panel);
+  border: 2px solid var(--bg-panel-light);
+  color: var(--text-secondary);
+  font-family: var(--font-pixel);
+  font-size: 0.7rem;
+  padding: 0.4rem 0.75rem;
+  cursor: pointer;
+}
+
+.filter-chip:hover {
+  border-color: var(--gold);
+  color: var(--yellow);
+}
+
+.filter-chip.active {
+  background-color: var(--bg-panel-light);
+  border-color: var(--gold);
+  color: var(--yellow);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.quest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}

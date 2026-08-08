@@ -1,0 +1,124 @@
+.quest-detail-page {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  align-self: flex-start;
+
+  &:hover {
+    color: var(--yellow);
+  }
+}
+
+.detail-layout {
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.detail-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.header-meta {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.7rem;
+}
+
+.cat-badge {
+  background-color: var(--bg-panel-light);
+  border: 1px solid var(--gold);
+  color: var(--yellow);
+  padding: 0.2rem 0.6rem;
+}
+
+.diff-badge {
+  padding: 0.2rem 0.6rem;
+  border: 1px solid currentColor;
+}
+
+.quest-d-title {
+  font-size: 1.6rem;
+  color: var(--text-primary);
+}
+
+.detail-rewards {
+  display: flex;
+  gap: 1.5rem;
+  background-color: var(--bg-panel-light);
+  border: 2px solid var(--crimson);
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.d-reward {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+}
+
+.detail-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1.75rem;
+}
+
+.section-h {
+  font-size: 0.85rem;
+  color: var(--yellow);
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.section-p {
+  font-size: 1.05rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.hint-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hint-toggle-btn {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--yellow);
+  font-size: 0.65rem;
+  padding: 0.25rem 0.5rem;
+}
+
+.hint-box {
+  background-color: #080406;
+  border: 2px dashed var(--gold);
+  color: var(--green);
+  padding: 1rem;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
+
+.detail-action {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+}

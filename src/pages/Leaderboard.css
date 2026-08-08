@@ -1,0 +1,123 @@
+.leaderboard-page {
+  padding-top: 2.5rem;
+  padding-bottom: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.lb-header {
+  text-align: center;
+}
+
+.lb-title {
+  font-size: 2.2rem;
+  color: var(--yellow);
+  margin-top: 0.25rem;
+}
+
+.lb-sub {
+  font-size: 0.95rem;
+  margin-top: 0.25rem;
+}
+
+.lb-layout {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.lb-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.lb-tr {
+  display: grid;
+  grid-template-columns: 100px 1fr 110px 140px 140px;
+  align-items: center;
+  padding: 0.85rem 1rem;
+}
+
+.lb-th {
+  background-color: var(--bg-panel);
+  border-bottom: 2px solid var(--crimson);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.lb-tb {
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--bg-panel-light);
+  font-size: 0.85rem;
+  transition: background-color 0.15s ease;
+}
+
+.lb-tb:hover {
+  background-color: var(--bg-panel-hover);
+}
+
+.rank-1 {
+  background: linear-gradient(90deg, rgba(255, 212, 0, 0.15) 0%, transparent 100%);
+  border-left: 4px solid var(--yellow);
+  .td-rank { color: var(--yellow); }
+}
+
+.rank-2 {
+  background: linear-gradient(90deg, rgba(215, 199, 176, 0.1) 0%, transparent 100%);
+  border-left: 4px solid #D7C7B0;
+  .td-rank { color: #D7C7B0; }
+}
+
+.rank-3 {
+  background: linear-gradient(90deg, rgba(255, 106, 0, 0.1) 0%, transparent 100%);
+  border-left: 4px solid var(--orange);
+  .td-rank { color: var(--orange); }
+}
+
+.current-player-row {
+  background-color: var(--bg-panel-light) !important;
+  border: 2px solid var(--gold) !important;
+  box-shadow: 2px 2px 0px #000000, 0 0 10px var(--gold-glow);
+}
+
+.td-player {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+}
+
+.player-avatar {
+  font-size: 1.1rem;
+}
+
+.player-name {
+  color: var(--text-primary);
+}
+
+.you-tag {
+  color: var(--yellow);
+  font-size: 0.65rem;
+  background-color: var(--bg-panel);
+  border: 1px solid var(--gold);
+  padding: 0.1rem 0.3rem;
+}
+
+.td-level {
+  color: var(--text-secondary);
+}
+
+.td-quests {
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .lb-tr {
+    grid-template-columns: 70px 1fr 90px;
+
+    .td-xp, .td-quests {
+      display: none;
+    }
+  }
+}

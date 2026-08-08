@@ -1,0 +1,58 @@
+.pixel-card {
+  background-color: var(--bg-panel);
+  border: 3px solid var(--crimson);
+  box-shadow: 4px 4px 0px #000000;
+  padding: 1.25rem;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.pixel-card-gold {
+  border-color: var(--gold);
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--gold-glow);
+}
+
+.pixel-card-red {
+  border-color: var(--red);
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--red-glow);
+}
+
+.pixel-card-boss {
+  background: linear-gradient(135deg, #2A050A 0%, #160509 100%);
+  border: 3px solid var(--red);
+  box-shadow: 4px 4px 0px #000000, 0 0 20px var(--red-glow);
+  animation: pulseRed 3s infinite ease-in-out;
+}
+
+.pixel-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 6px 6px 0px #000000, 0 0 15px var(--gold-glow);
+  border-color: var(--yellow);
+  cursor: pointer;
+}
+
+.pixel-panel {
+  background-color: var(--bg-secondary);
+  border: 3px solid var(--bg-panel-light);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.pixel-panel-header {
+  background-color: var(--bg-panel);
+  border-bottom: 2px solid var(--crimson);
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.pixel-panel-title {
+  font-family: var(--font-pixel);
+  font-size: 0.9rem;
+  color: var(--yellow);
+  letter-spacing: 0.5px;
+}
+
+.pixel-panel-body {
+  padding: 1.25rem;
+}

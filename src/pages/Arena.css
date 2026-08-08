@@ -1,0 +1,159 @@
+.arena-page {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  flex-direction: column;
+}
+
+.arena-hud {
+  background-color: var(--bg-panel);
+  border-bottom: 2px solid var(--crimson);
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.arena-hud-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.back-link {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+
+  &:hover {
+    color: var(--yellow);
+  }
+}
+
+.arena-quest-tag {
+  color: var(--yellow);
+  font-size: 0.75rem;
+}
+
+.arena-quest-title {
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.arena-hud-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.75rem;
+}
+
+.arena-stat {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.arena-workspace {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  flex-grow: 1;
+  gap: 1px;
+  background-color: var(--crimson);
+}
+
+.arena-brief-panel {
+  background-color: var(--bg-secondary);
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  overflow-y: auto;
+}
+
+.brief-header {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.cat-chip {
+  font-size: 0.65rem;
+  background-color: var(--bg-panel);
+  border: 1px solid var(--gold);
+  color: var(--yellow);
+  padding: 0.2rem 0.5rem;
+}
+
+.diff-chip {
+  font-size: 0.65rem;
+  padding: 0.2rem 0.5rem;
+  border: 1px solid currentColor;
+}
+
+.brief-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.brief-h {
+  font-size: 0.75rem;
+  color: var(--yellow);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.brief-p {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.hint-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.hint-btn {
+  background: none;
+  border: 1px solid var(--gold);
+  color: var(--yellow);
+  font-size: 0.65rem;
+  padding: 0.15rem 0.4rem;
+}
+
+.arena-hint-box {
+  background-color: #050203;
+  border: 1px dashed var(--gold);
+  color: var(--green);
+  padding: 0.75rem;
+  font-size: 1rem;
+  margin-top: 0.4rem;
+}
+
+.arena-editor-col {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+}
+
+.editor-top-wrapper {
+  flex-grow: 1;
+}
+
+.console-bottom-wrapper {
+  height: 240px;
+}
+
+@media (max-width: 1024px) {
+  .arena-workspace {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,103 @@
+.pixel-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-family: var(--font-pixel);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.1s ease, box-shadow 0.1s ease, background-color 0.2s ease;
+  user-select: none;
+  white-space: nowrap;
+}
+
+/* SIZES */
+.pixel-btn-sm {
+  font-size: 0.75rem;
+  padding: 0.5rem 0.85rem;
+  border-width: 2px;
+}
+
+.pixel-btn-md {
+  font-size: 0.9rem;
+  padding: 0.75rem 1.25rem;
+  border-width: 3px;
+}
+
+.pixel-btn-lg {
+  font-size: 1.1rem;
+  padding: 1rem 1.75rem;
+  border-width: 3px;
+}
+
+/* VARIANTS */
+.pixel-btn-gold {
+  background-color: var(--gold);
+  color: var(--text-dark);
+  border: 3px solid #FFF4D0;
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--gold-glow);
+}
+
+.pixel-btn-gold:hover:not(:disabled) {
+  background-color: var(--yellow);
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px #000000, 0 0 15px var(--yellow);
+}
+
+.pixel-btn-gold:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.pixel-btn-red {
+  background-color: var(--red);
+  color: #FFFFFF;
+  border: 3px solid #FF8888;
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--red-glow);
+}
+
+.pixel-btn-red:hover:not(:disabled) {
+  background-color: #FF4048;
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px #000000, 0 0 15px var(--red-glow);
+}
+
+.pixel-btn-red:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 2px 2px 0px #000000;
+}
+
+.pixel-btn-green {
+  background-color: var(--green);
+  color: var(--text-dark);
+  border: 3px solid #AAFFCC;
+  box-shadow: 4px 4px 0px #000000, 0 0 10px var(--green-glow);
+}
+
+.pixel-btn-green:hover:not(:disabled) {
+  background-color: #33FF88;
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px #000000, 0 0 15px var(--green-glow);
+}
+
+.pixel-btn-dark {
+  background-color: var(--bg-panel-light);
+  color: var(--text-primary);
+  border: 3px solid var(--crimson);
+  box-shadow: 4px 4px 0px #000000;
+}
+
+.pixel-btn-dark:hover:not(:disabled) {
+  background-color: var(--bg-panel-hover);
+  border-color: var(--yellow);
+  transform: translateY(-2px);
+  box-shadow: 6px 6px 0px #000000, 0 0 8px var(--gold-glow);
+}
+
+.pixel-btn-disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(80%);
+}
